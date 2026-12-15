@@ -3,7 +3,7 @@
 
 package:
   name: r-webutils
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fac1c5e4ee6e45bafa4a45996ecdadc45f6cf37634f3f0ba45adcbc6fe2bc484
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
